@@ -5,6 +5,7 @@ Estudante de Engenharia de Software no IBMEC (formatura em 2029), aprendendo des
 - **Estudando agora:** Java e orientação a objetos
 - **Próximos passos:** testes, SQL, Spring Boot, Docker e AWS
 - **Meus estudos, aula por aula:** [estudos-alura](https://github.com/lucascunha07112006-hash/estudos-alura)
+- **LinkedIn:** [linkedin.com/in/lucascunha07112006](https://www.linkedin.com/in/lucascunha07112006)
 
 ### Projetos
 
