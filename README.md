@@ -8,6 +8,6 @@ Estudante de Engenharia de Software no IBMEC (formatura em 2029), aprendendo des
 
 ### Projetos
 
-- **[Site de Pokémons](https://github.com/lucascunha07112006-hash/site-pokemons)** (Desenvolvimento Web, IBMEC): galeria com busca por nome e por tipo, favoritos salvos no navegador e resumo dos escolhidos, em HTML, CSS e JavaScript puro, com a PokeAPI. [Ver no ar](https://lucascunha07112006-hash.github.io/site-pokemons/)
+- **[PokéColeção](https://github.com/lucascunha07112006-hash/site-pokemons)** (Desenvolvimento Web, IBMEC): site de Pokémons com galeria com busca por nome e por tipo, favoritos salvos no navegador e resumo dos escolhidos, em HTML, CSS e JavaScript puro, com a PokeAPI. [Ver no ar](https://lucascunha07112006-hash.github.io/site-pokemons/)
 - **[Palavra Mágica](https://github.com/Lucas-IBMEC/ibmec-metodosageis-nexus-jogo)** (Métodos Ágeis, IBMEC): jogo de cartas para aprender a montar bons prompts de IA, com um aplicativo web para o professor conduzir a partida. Feito em grupo, com Scrumban. [Ver no ar](https://lucas-ibmec.github.io/ibmec-metodosageis-nexus-jogo/)
 - **[Play Makerz e One to One](https://github.com/IgDrArtikulator/PFE-2026-2-Grupo-4-vanila)** (projeto em grupo, IBMEC): site de dois estúdios de treino, em HTML, CSS e JavaScript e depois [em React](https://github.com/IgDrArtikulator/PFE-2026-2-Grupo-4-react). Minha parte foi o agendamento da aula experimental, com dias, horários e reservas salvas no navegador. [Ver no ar](https://igdrartikulator.github.io/PFE-2026-2-Grupo-4-vanila/)
