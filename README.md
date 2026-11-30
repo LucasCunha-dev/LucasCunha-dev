@@ -1,9 +1,9 @@
 ### Oi, eu sou o Lucas
 
-Estudante de Engenharia de Software no IBMEC (formatura em 2029), aprendendo desenvolvimento back-end com Java. Tenho interesse em mercado financeiro e estou em busca de estágio.
+Estudante de Engenharia de Software no IBMEC, indo para o 3º período (formatura em 2029). Estou aprendendo desenvolvimento back-end com Java e busco estágio em back-end.
 
 - **Estudando agora:** Java e orientação a objetos
-- **Próximos passos:** testes, SQL, Spring Boot, Docker e AWS
+- **Próximos passos:** testes, Git, SQL, Spring Boot, Docker, CI e AWS
 - **Meus estudos, aula por aula:** [estudos-alura](https://github.com/LucasCunha-dev/estudos-alura)
 - **LinkedIn:** [linkedin.com/in/lucascunha07112006](https://www.linkedin.com/in/lucascunha07112006)
 
