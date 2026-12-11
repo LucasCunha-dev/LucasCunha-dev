@@ -1,11 +1,14 @@
 ### Oi, eu sou o Lucas
 
-Estudante de Engenharia de Software no IBMEC, indo para o 3º período (formatura em 2029). Quero começar a carreira em dados e busco estágio em dados ou back-end. Tenho interesse em mercado financeiro, então os meus projetos vão usar dados públicos da CVM e do Banco Central.
+Estudante de Engenharia de Software no IBMEC, no Rio de Janeiro, indo para o 3º período (formatura em 2029). Estou construindo a minha carreira em **cibersegurança**, com Python como base, e busco o primeiro estágio em segurança da informação: SOC (Blue Team), nuvem ou segurança de aplicações.
 
-- **Estudando agora:** Java e orientação a objetos
-- **Próximos passos:** Python e Linux, SQL, Excel e Power BI, pandas e estatística; depois, back-end com Spring Boot, Docker e AWS
-- **Meus estudos, aula por aula:** [estudos-alura](https://github.com/LucasCunha-dev/estudos-alura)
+- **Estudando agora:** Python, Git e PostgreSQL (T1 do meu plano)
+- **O caminho:** base de TI (Linux, redes, HTTP) → fundamentos de cibersegurança → SOC → nuvem (AWS) → AppSec e DevSecOps → pentest
+- **Praticando em:** TryHackMe, OverTheWire, picoCTF e laboratório próprio. Só ataco o que é meu ou o que foi feito para isso.
+- **Meus estudos, trilha a trilha:** [estudos-alura](https://github.com/LucasCunha-dev/estudos-alura)
 - **LinkedIn:** [linkedin.com/in/lucascunha07112006](https://www.linkedin.com/in/lucascunha07112006)
+
+*Software Engineering student in Rio de Janeiro, focused on cybersecurity (SOC, cloud and AppSec) with Python. Looking for a security internship.*
 
 ### Projetos em grupo (em outras contas)
 
